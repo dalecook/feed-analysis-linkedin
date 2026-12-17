@@ -1,0 +1,20 @@
+{
+  "name": "feed-analysis-linkedin",
+  "displayName": "Feed Analysis: LinkedIn",
+  "version": "1.0.0",
+  "description": "Give it one LinkedIn profile link. It reads that person's recent posts and writes a detailed, best-guess markdown analysis of their views by subject, with a TL;DR, a scope section and a list of claims to check.",
+  "author": {
+    "name": "Dale Cook"
+  },
+  "homepage": "https://github.com/dalecook/feed-analysis-linkedin",
+  "repository": "https://github.com/dalecook/feed-analysis-linkedin",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "research",
+    "analysis",
+    "skill",
+    "claude-in-chrome"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}
