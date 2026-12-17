@@ -4,6 +4,10 @@ Give Claude one LinkedIn profile link. It reads that person's recent posts and w
 
 It is a Claude skill, packaged as a plugin. There is a sister plugin for Medium (`feed-analysis-medium`), and each one only accepts links for its own platform.
 
+## WARNING
+
+**Automated scrolling of a logged-in LinkedIn session is against LinkedIn's terms and can get an account rate-limited or restricted. Use this for your own personal research, keep runs small, and don't republish other people's text. You are responsible for how you use it. Large time and post overrides mean a lot more scrolling, so they raise the risk.**
+
 ## What you get
 
 One file, `<author>-analysis.md`, with:
